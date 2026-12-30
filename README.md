@@ -2,6 +2,8 @@
 
 Systems Rust engineer building a modular `#![no_std]`, zero-copy, mechanically sympathetic ecosystem — from raw silicon intrinsics and aligned memory primitives up to binary containers, engines, and game runtimes.
 
+[CV / Resume](https://ulquiorracode.github.io/cv/) · [CV Source](https://github.com/ulquiorracode/cv)
+
 ## Ecosystem Architecture
 
 ```mermaid
