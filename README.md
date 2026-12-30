@@ -1,51 +1,24 @@
 # ulquiorracode
 
-Systems Rust engineer building a modular `#![no_std]`, zero-copy, mechanically sympathetic ecosystem — from raw silicon intrinsics and aligned memory primitives up to binary containers, engines, and game runtimes.
+[![Rust](https://img.shields.io/badge/Rust-no__std%20%7C%20zero--copy-000000?style=flat-square&logo=rust&logoColor=white)](https://github.com/ulquiorracode?tab=repositories&language=rust)
+[![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/ulquiorracode?tab=repositories&language=c%23)
+[![Python](https://img.shields.io/badge/Python-Tooling%20%26%20Automation-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/ulquiorracode?tab=repositories&language=python)
+[![CV](https://img.shields.io/badge/CV-Live-2ea44f?style=flat-square)](https://ulquiorracode.github.io/cv/)
+
+Systems & Software Engineer (**Rust · C# · Python**) — currently focused on building a modular `#![no_std]`, zero-copy, mechanically sympathetic Rust ecosystem from raw silicon intrinsics up to binary containers, engines, and game runtimes.
 
 [CV / Resume](https://ulquiorracode.github.io/cv/) · [CV Source](https://github.com/ulquiorracode/cv)
 
 ## Ecosystem Architecture
 
 ```mermaid
-flowchart BT
-    subgraph L0["Layer 0 — Silicon, Memory & Primitives"]
-        sk["silicon-kit (ISA / SIMD / CpuCaps)"]
-        ak["align-kit (AlignedBuf / CachePadded)"]
-        oi["odd-int (non-standard integers)"]
-        np["narrow-ptr (compact pointers)"]
-        mr["machine-rs (compile-time FSM)"]
-    end
+flowchart LR
+    L0["L0: Silicon & Memory<br/>silicon-kit · align-kit<br/>odd-int · narrow-ptr · machine-rs"]
+    L1["L1: Concurrency & Pipelines<br/>wire-ring · stitch-rs"]
+    L2["L2: Storage & Formats<br/>ipatlas · statefs-rs<br/>flat-formats-rs"]
+    L3["L3: Proving Ground<br/>goldsrc-rs · template-systems-rs"]
 
-    subgraph L1["Layer 1 — Concurrency & Pipelines"]
-        wr["wire-ring (lock-free SPSC)"]
-        st["stitch-rs / stitch-data (SMA & columnar)"]
-    end
-
-    subgraph L2["Layer 2 — Engines & Binary Containers"]
-        ip["ipatlas (GeoIP / Threat DB)"]
-        sf["statefs-rs (in-memory VFS / config)"]
-        ff["flat-formats-rs (asset & demo DMA)"]
-    end
-
-    subgraph L3["Layer 3 — Proving Ground & Templates"]
-        gs["goldsrc-rs (Rust engine runtime)"]
-        tp["template-systems-rs"]
-    end
-
-    ak -.-> sk
-    ak --> wr
-    ak --> st
-    ak --> ff
-    sk --> st
-    sk --> ip
-    sk --> ff
-    oi --> np
-    np --> st
-    np --> ip
-    np --> ff
-    st --> ip
-    sf --> gs
-    ff --> gs
+    L0 --> L1 --> L2 --> L3
 ```
 
 ## Projects by Layer
