@@ -13,7 +13,7 @@ Systems & Software Engineer (**Rust · C# · Python**) — currently focused on 
 
 ```mermaid
 flowchart LR
-    L0["L0: Silicon & Memory<br/>silicon-kit · align-kit<br/>odd-int · narrow-ptr · machine-rs"]
+    L0["L0: Silicon, Memory & Encoding<br/>silicon-kit · align-kit · odd-int<br/>narrow-ptr · pack-kit · fuse-kit · machine-rs"]
     L1["L1: Concurrency & Pipelines<br/>wire-ring · stitch-rs"]
     L2["L2: Storage & Formats<br/>ipatlas · statefs-rs<br/>flat-formats-rs"]
     L3["L3: Proving Ground<br/>goldsrc-rs · template-systems-rs"]
@@ -29,6 +29,8 @@ flowchart LR
 | [**silicon-kit-rs**](https://github.com/ulquiorracode/silicon-kit-rs) | Pure `#![no_std]` ISA intrinsics, `CpuCaps` (x86_64 + ARM64), F16C, BMI2, CRC32C, non-temporal streaming stores |
 | [**align-kit-rs**](https://github.com/ulquiorracode/align-kit-rs) | `#![no_std]` aligned memory primitives: `AlignedSlice`, `AlignedBuf` (`CacheLineBuf`, `DmaBuf`, `PageBuf`), `AlignedVec`, `CachePadded` (64B/128B), `AlignedStack` |
 | [**odd-int-rs**](https://github.com/ulquiorracode/odd-int-rs) | Zero-overhead non-standard integer widths (`u24`, `u48`, etc.) with `zerocopy` support |
+| [**pack-kit-rs**](https://github.com/ulquiorracode/pack-kit-rs) | `#![no_std]` structural multi-field packing (`Bounded<MAX>`, `Auto`/`Speed`/`Density`, 2-cycle delta-in-place splice, Chen-Ho DPD, Morton 2D/3D) |
+| [**fuse-kit-rs**](https://github.com/ulquiorracode/fuse-kit-rs) | `#![no_std]` zero-copy algebraic $GF(2)$ 3-wise Binary Fuse filters (`BinaryFuse8`/`16`) and keyless `O(1)` static retrieval maps (`StaticFuseU8`/`16`) |
 | [**narrow-ptr-rs**](https://github.com/ulquiorracode/narrow-ptr-rs) | Compact index-based pointers for dense cache-friendly structures |
 | [**machine-rs**](https://github.com/ulquiorracode/machine-rs) | Zero-cost compile-time state machines and protocol automata |
 
