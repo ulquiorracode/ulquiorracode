@@ -13,8 +13,8 @@ Systems & Software Engineer (**Rust · C# · Python**) — currently focused on 
 
 ```mermaid
 flowchart LR
-    L0["L0: Silicon, Memory & Encoding<br/>silicon-kit · align-kit · odd-int<br/>narrow-ptr · pack-kit · fuse-kit · machine-rs"]
-    L1["L1: Concurrency & Pipelines<br/>wire-ring · stitch-rs"]
+    L0["L0: Silicon, Memory & Encoding<br/>silicon-kit · align-kit · odd-int<br/>narrow-ptr · pack-kit · fuse-kit · sym-kit · machine-rs"]
+    L1["L1: Concurrency, Telemetry & Pipelines<br/>wire-ring · flight-kit · stitch-rs"]
     L2["L2: Storage & Formats<br/>ipatlas · statefs-rs<br/>flat-formats-rs"]
     L3["L3: Proving Ground<br/>goldsrc-rs · template-systems-rs"]
 
@@ -30,7 +30,8 @@ flowchart LR
 | [**align-kit-rs**](https://github.com/ulquiorracode/align-kit-rs) | `#![no_std]` aligned memory primitives: `AlignedSlice`, `AlignedBuf` (`CacheLineBuf`, `DmaBuf`, `PageBuf`), `AlignedVec`, `CachePadded` (64B/128B), `AlignedStack` |
 | [**odd-int-rs**](https://github.com/ulquiorracode/odd-int-rs) | Zero-overhead non-standard integer widths (`u24`, `u48`, etc.) with `zerocopy` support |
 | [**pack-kit-rs**](https://github.com/ulquiorracode/pack-kit-rs) | `#![no_std]` structural multi-field packing (`Bounded<MAX>`, `Auto`/`Speed`/`Density`, 2-cycle delta-in-place splice, Chen-Ho DPD, Morton 2D/3D) |
-| [**fuse-kit-rs**](https://github.com/ulquiorracode/fuse-kit-rs) | `#![no_std]` zero-copy algebraic $GF(2)$ 3-wise Binary Fuse filters (`BinaryFuse8`/`16`) and keyless `O(1)` static retrieval maps (`StaticFuseU8`/`16`) |
+| [**fuse-kit-rs**](https://github.com/ulquiorracode/fuse-kit-rs) | `#![no_std]` zero-copy algebraic $GF(2)$ 3-wise & 4-wise Binary Fuse filters and keyless `O(1)` static retrieval maps (`StaticFuseU8`/`16`/`32`) |
+| [**sym-kit-rs**](https://github.com/ulquiorracode/sym-kit-rs) | `#![no_std]` arena-backed `StringInterner` and zero-copy `fuse-kit` `O(1)` `FrozenSymbolTable` |
 | [**narrow-ptr-rs**](https://github.com/ulquiorracode/narrow-ptr-rs) | Compact index-based pointers for dense cache-friendly structures |
 | [**machine-rs**](https://github.com/ulquiorracode/machine-rs) | Zero-cost compile-time state machines and protocol automata |
 
@@ -38,6 +39,7 @@ flowchart LR
 | Project | Focus |
 | :--- | :--- |
 | [**wire-ring-rs**](https://github.com/ulquiorracode/wire-ring-rs) | Lock-free SPSC ring buffer with zero-copy slice leasing and virtual memory mirroring |
+| [**flight-kit-rs**](https://github.com/ulquiorracode/flight-kit-rs) | Zero-allocation `#![no_std]` circular flight recorder (`pack-kit` `U24` headers) and CRC32C-verified crash-dump snapshot reader |
 | [**stitch-rs**](https://github.com/ulquiorracode/stitch-rs) / [**stitch-data**](https://github.com/stitch-rs/stitch-data) | Monomorphic Sewing Machine Architecture (SMA) pipelines, SIMD bit-packing, columnar telemetry & framing |
 
 ### Layer 2 — Storage, Lookup & Binary Containers
