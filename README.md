@@ -9,6 +9,8 @@ Systems & Software Engineer (**Rust · C# · Python**) — currently focused on 
 
 [CV / Resume](https://ulquiorracode.github.io/cv/) · [CV Source](https://github.com/ulquiorracode/cv)
 
+> *Unused RAM may be wasted RAM — but memory bloat steals cache space and bandwidth, and adds latency.*
+
 ## Ecosystem Architecture
 
 ```mermaid
